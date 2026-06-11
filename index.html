@@ -1,0 +1,1815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vetkey Animal Health Solutions – Premium veterinary medicines, feed supplements, injectables, and healthcare products for poultry, cattle, pets & livestock across India.">
+<title>Vetkey Animal Health Solutions</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ============ RESET & BASE ============ */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;color:#1a1a1a;background:#fff;overflow-x:hidden;padding-bottom:60px}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+:root{--green:#1a8f3c;--green-dark:#127030;--green-light:#e8f7ed;--green-mid:#b8dfc5;--wa:#25d366;--text:#1a1a1a;--muted:#666;--border:#e8e8e8;--card-shadow:0 4px 20px rgba(0,0,0,0.08);--radius:14px}
+
+/* ============ CONTAINER ============ */
+.container{max-width:1200px;margin:0 auto;padding:0 16px}
+
+/* ============ BUTTONS ============ */
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;border:none;padding:11px 22px;border-radius:30px;font-size:13px;font-weight:600;cursor:pointer;font-family:'Poppins',sans-serif;transition:all .2s;white-space:nowrap}
+.btn-primary:hover{background:var(--green-dark);transform:translateY(-1px);box-shadow:0 6px 20px rgba(26,143,60,.3)}
+.btn-wa{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#333;border:1.5px solid #ddd;padding:11px 18px;border-radius:30px;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s;white-space:nowrap}
+.btn-wa:hover{border-color:var(--wa);color:var(--wa)}
+.btn-wa i{color:var(--wa);font-size:16px}
+.w100{width:100%;justify-content:center}
+.mt8{margin-top:8px}
+
+/* ============ TRUST BAR ============ */
+.trust-bar{background:var(--green);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:7px 20px;font-size:12px;font-weight:500;gap:10px;flex-wrap:wrap}
+.trust-bar i{margin-right:5px}
+.trust-bar-right{display:flex;align-items:center;gap:5px}
+@media(max-width:480px){.trust-bar-right{display:none}}
+
+/* ============ NAVBAR ============ */
+.navbar{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:200;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav-inner{display:flex;align-items:center;gap:12px;padding:11px 16px;max-width:1200px;margin:0 auto}
+.hamburger{background:none;border:none;cursor:pointer;font-size:20px;color:#333;display:none;padding:4px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:38px;height:38px;background:var(--green);border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;font-weight:700;position:relative;flex-shrink:0}
+.logo-paw{position:absolute;bottom:-3px;right:-3px;font-size:11px}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-text .brand{font-size:14px;font-weight:800;color:#1a1a1a}
+.logo-text .tagline{font-size:8px;font-weight:600;letter-spacing:2.5px;color:#888;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:4px;margin-left:auto}
+.nav-link{font-size:13px;font-weight:500;color:#555;padding:6px 12px;border-radius:20px;transition:all .2s}
+.nav-link:hover,.nav-link.active{color:var(--green);background:var(--green-light)}
+.nav-right{display:flex;align-items:center;gap:10px;margin-left:12px}
+.nav-icon{background:none;border:none;cursor:pointer;font-size:17px;color:#444;padding:6px;border-radius:50%;transition:all .2s;position:relative}
+.nav-icon:hover{background:var(--green-light);color:var(--green)}
+.cart-badge{position:absolute;top:-3px;right:-3px;background:var(--green);color:#fff;font-size:9px;font-weight:700;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.nav-wa{width:36px;height:36px;background:var(--wa);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:19px;flex-shrink:0;transition:transform .2s}
+.nav-wa:hover{transform:scale(1.1)}
+
+/* Search Bar */
+.search-bar{padding:0 16px 12px;max-width:1200px;margin:0 auto;display:none;position:relative}
+.search-bar.open{display:flex;gap:8px;align-items:center}
+.search-bar input{flex:1;border:1.5px solid var(--border);border-radius:25px;padding:9px 18px;font-family:'Poppins',sans-serif;font-size:13px;outline:none;transition:border .2s}
+.search-bar input:focus{border-color:var(--green)}
+.search-bar button{background:var(--green);color:#fff;border:none;width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:14px;flex-shrink:0}
+.search-results{position:absolute;top:46px;left:16px;right:60px;background:#fff;border:1.5px solid var(--border);border-radius:12px;box-shadow:var(--card-shadow);z-index:300;display:none;max-height:280px;overflow-y:auto}
+.search-results.open{display:block}
+.sr-item{padding:10px 16px;font-size:13px;cursor:pointer;border-bottom:1px solid #f5f5f5;display:flex;align-items:center;gap:10px;transition:background .15s}
+.sr-item:hover{background:var(--green-light)}
+.sr-item:last-child{border-bottom:none}
+.sr-icon{font-size:20px}
+
+/* Mobile nav */
+@media(max-width:768px){
+  .hamburger{display:block}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:12px 16px;border-bottom:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.1);gap:4px;align-items:flex-start;z-index:201}
+  .nav-links.open{display:flex}
+  .nav-link{width:100%;padding:10px 16px;border-radius:10px}
+}
+
+/* ============ HERO ============ */
+.hero{background:#fff;padding:28px 16px 0;overflow:hidden}
+.hero-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;min-height:300px;position:relative}
+.hero-text{flex:1;z-index:2}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:var(--green-light);color:var(--green);font-size:11.5px;font-weight:600;padding:5px 12px;border-radius:20px;margin-bottom:14px;border:1px solid var(--green-mid)}
+.hero-badge i{font-size:11px}
+.hero-text h1{font-size:clamp(26px,5vw,42px);font-weight:900;color:#1a1a1a;line-height:1.15;margin-bottom:6px}
+.green{color:var(--green)}
+.hero-text h2{font-size:clamp(15px,2.5vw,22px);font-weight:600;color:#1a1a1a;margin-bottom:12px}
+.hero-text p{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:22px;max-width:460px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* Hero Visual */
+.hero-visual{width:320px;height:280px;position:relative;flex-shrink:0}
+.hero-circle{width:260px;height:260px;background:radial-gradient(circle,#d4f0df 0%,#b2d9c2 70%,transparent 100%);border-radius:50%;position:absolute;top:10px;right:0}
+.hero-animals{position:absolute;top:8px;right:40px;font-size:80px;z-index:2;filter:drop-shadow(0 4px 8px rgba(0,0,0,.15))}
+.hero-animals-row{position:absolute;top:12px;right:0;display:flex;gap:4px;z-index:2}
+.hero-animals-row span{font-size:36px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.12))}
+.hero-bottles{position:absolute;bottom:0;right:0;display:flex;gap:4px;align-items:flex-end;z-index:3}
+.hb{display:flex;flex-direction:column;align-items:center;justify-content:space-between;border-radius:6px;padding:5px 4px 4px;color:#fff;font-size:7px;font-weight:700;text-align:center}
+.hb1{background:linear-gradient(160deg,#2d7a2d,#1a5c1a);width:32px;height:52px}
+.hb2{background:linear-gradient(160deg,#1565a8,#0d4f8a);width:36px;height:60px}
+.hb3{background:linear-gradient(160deg,#388e3c,#1b5e20);width:32px;height:46px}
+.hb4{background:linear-gradient(160deg,#5a3e8a,#3a1f6e);width:26px;height:52px}
+.hb5{background:linear-gradient(160deg,#b5451b,#8b2500);width:24px;height:40px}
+.hb span{line-height:1.2}
+.leaf{position:absolute;font-size:22px;z-index:1;animation:float 3s ease-in-out infinite}
+.leaf1{top:20px;left:20px;animation-delay:0s}
+.leaf2{top:60px;right:20px;animation-delay:1.5s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-10deg)}50%{transform:translateY(-8px) rotate(10deg)}}
+
+/* Trust Strip */
+.trust-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:28px;border-top:1px solid var(--border);border-radius:0}
+.ts-item{display:flex;align-items:center;gap:10px;padding:14px 16px;border-right:1px solid var(--border)}
+.ts-item:last-child{border-right:none}
+.ts-item i{font-size:22px;color:var(--green);flex-shrink:0}
+.ts-item div{display:flex;flex-direction:column}
+.ts-item b{font-size:12px;color:#1a1a1a;font-weight:700}
+.ts-item span{font-size:10.5px;color:var(--muted)}
+@media(max-width:768px){
+  .hero-inner{flex-direction:column;gap:0;padding-bottom:0}
+  .hero-text{width:100%}
+  .hero-visual{width:100%;height:200px;margin-top:8px}
+  .hero-circle{width:180px;height:180px;top:5px;right:0}
+  .hero-animals{font-size:56px;right:20px;top:4px}
+  .hero-animals-row span{font-size:26px}
+  .trust-strip{grid-template-columns:repeat(2,1fr)}
+  .ts-item:nth-child(2){border-right:none}
+  .ts-item:nth-child(3){border-top:1px solid var(--border)}
+  .ts-item:nth-child(4){border-top:1px solid var(--border);border-right:none}
+}
+
+/* ============ CATEGORIES ============ */
+.categories-section{padding:22px 0;background:#fff}
+.cat-grid{display:flex;justify-content:space-between;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 6px}
+.cat-grid::-webkit-scrollbar{display:none}
+.cat-item{display:flex;flex-direction:column;align-items:center;gap:7px;cursor:pointer;min-width:70px;padding:10px 6px;border-radius:12px;transition:all .2s;flex-shrink:0}
+.cat-item:hover,.cat-item.active{background:var(--green-light)}
+.cat-icon{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--border);background:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 2px 8px rgba(0,0,0,.07);transition:all .2s}
+.cat-item:hover .cat-icon,.cat-item.active .cat-icon{border-color:var(--green);box-shadow:0 4px 14px rgba(26,143,60,.2)}
+.cat-icon i{font-size:22px;color:#555}
+.cat-item span{font-size:10.5px;font-weight:600;color:#333;text-align:center;line-height:1.25}
+
+/* ============ SECTION LABELS ============ */
+.section-label{font-size:11px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.section-title{font-size:clamp(18px,3vw,26px);font-weight:800;color:#1a1a1a}
+
+/* ============ PRODUCTS ============ */
+.products-section{padding:28px 0 32px;background:#f8faf8}
+.section-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px;flex-wrap:wrap;gap:12px}
+.filter-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.ftab{background:#fff;border:1.5px solid var(--border);color:#555;padding:6px 14px;border-radius:20px;font-size:11.5px;font-weight:600;cursor:pointer;transition:all .2s;font-family:'Poppins',sans-serif}
+.ftab:hover,.ftab.active{background:var(--green);color:#fff;border-color:var(--green)}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+
+/* Product Card */
+.product-card{background:#fff;border-radius:var(--radius);padding:14px;box-shadow:var(--card-shadow);border:1px solid #f0f0f0;transition:all .25s;cursor:pointer;position:relative}
+.product-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.12)}
+.product-card.hidden{display:none}
+.pc-img{width:100%;height:120px;background:#f8faf8;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;overflow:hidden}
+.pc-emoji{font-size:56px;line-height:1}
+.pc-bottle{display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:10px;color:#fff;font-weight:700;text-align:center;padding:8px;height:100%;width:80px}
+.pc-bottle span{font-size:8px;line-height:1.3}
+.pc-tag{display:inline-block;font-size:9px;font-weight:700;padding:2px 9px;border-radius:10px;margin-bottom:6px;letter-spacing:0.3px;text-transform:uppercase}
+.tag-cattle{background:#e3f2fd;color:#1565c0;border:1px solid #90caf9}
+.tag-poultry{background:#fff8e1;color:#f57f17;border:1px solid #ffcc02}
+.tag-injectable{background:#f3e5f5;color:#6a1b9a;border:1px solid #ce93d8}
+.tag-supplement{background:#e8f5e9;color:#1b5e20;border:1px solid #a5d6a7}
+.tag-dewormer{background:#fff3e0;color:#e65100;border:1px solid #ffb74d}
+.tag-antibiotic{background:#fce4ec;color:#880e4f;border:1px solid #f48fb1}
+.tag-other{background:#f5f5f5;color:#424242;border:1px solid #bdbdbd}
+.pc-name{font-size:13.5px;font-weight:700;color:#1a1a1a;margin-bottom:4px}
+.pc-desc{font-size:11px;color:var(--muted);line-height:1.45;margin-bottom:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-price{font-size:12px;font-weight:700;color:var(--green);margin-bottom:8px}
+.pc-bottom{display:flex;gap:7px}
+.pc-wa{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:600;color:#128c7e;cursor:pointer;flex:1;padding:7px 10px;background:#f0fdf4;border-radius:8px;border:1px solid #b6e6c9;transition:all .2s}
+.pc-wa:hover{background:#dcfce7}
+.pc-wa i{color:var(--wa);font-size:13px}
+.pc-detail{display:flex;align-items:center;justify-content:center;gap:5px;font-size:11px;font-weight:600;color:var(--green);cursor:pointer;padding:7px 10px;background:var(--green-light);border-radius:8px;border:1px solid var(--green-mid);transition:all .2s}
+.pc-detail:hover{background:#d0eedd}
+.pc-cart{position:absolute;top:10px;right:10px;width:28px;height:28px;background:#fff;border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#555;cursor:pointer;transition:all .2s;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.pc-cart:hover{background:var(--green);color:#fff;border-color:var(--green)}
+
+@media(max-width:600px){.products-grid{grid-template-columns:repeat(2,1fr);gap:10px}.product-card{padding:10px}}
+
+/* ============ WHY SECTION ============ */
+.why-section{padding:48px 0;background:#fff}
+.why-inner{display:flex;gap:48px;align-items:flex-start;flex-wrap:wrap}
+.why-text{flex:1;min-width:260px}
+.why-text h2{font-size:clamp(20px,3vw,30px);font-weight:800;margin:8px 0 20px;line-height:1.2}
+.why-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:24px}
+.why-list li{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:#444;font-weight:500;line-height:1.5}
+.why-list li i{color:var(--green);font-size:15px;margin-top:1px;flex-shrink:0}
+.why-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;flex:1;min-width:240px}
+.stat-card{background:var(--green-light);border-radius:14px;padding:22px 18px;text-align:center;border:1px solid var(--green-mid)}
+.stat-num{display:block;font-size:32px;font-weight:900;color:var(--green);line-height:1}
+.stat-label{display:block;font-size:12px;color:#555;font-weight:500;margin-top:4px}
+
+/* ============ TESTIMONIALS ============ */
+.testimonials-section{padding:44px 0;background:#f8faf8}
+.testimonials-wrap{display:flex;align-items:center;gap:10px;overflow:hidden}
+.tslide-btn{background:#fff;border:1.5px solid var(--border);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:13px;color:#555;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.08);transition:all .2s}
+.tslide-btn:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.testimonials-slider{display:flex;gap:16px;overflow:hidden;flex:1}
+.tcard{background:#fff;border-radius:14px;padding:20px;min-width:100%;box-shadow:var(--card-shadow);border:1px solid #f0f0f0}
+.tquote i{font-size:24px;color:var(--green);opacity:.3;margin-bottom:10px}
+.tcard p{font-size:13px;color:#444;line-height:1.65;margin-bottom:14px}
+.tauthor{display:flex;align-items:center;gap:10px}
+.tavatar{width:40px;height:40px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:16px;flex-shrink:0}
+.tauthor b{display:block;font-size:13px;font-weight:700}
+.tauthor span{font-size:11px;color:var(--muted)}
+.t-dots{display:flex;justify-content:center;gap:6px;margin-top:16px}
+.t-dot{width:8px;height:8px;border-radius:50%;background:var(--green-mid);cursor:pointer;transition:all .2s}
+.t-dot.active{background:var(--green);width:20px;border-radius:4px}
+
+/* ============ INQUIRY SECTION ============ */
+.inquiry-section{padding:48px 0;background:#fff}
+.inquiry-inner{display:flex;gap:48px;align-items:flex-start;flex-wrap:wrap}
+.inquiry-text{flex:1;min-width:260px}
+.inquiry-text h2{font-size:clamp(20px,3vw,28px);font-weight:800;margin:8px 0 12px}
+.inquiry-text p{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:20px}
+.contact-info{display:flex;flex-direction:column;gap:10px;margin-bottom:20px}
+.ci-item{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:#444}
+.ci-item i{color:var(--green);font-size:15px;margin-top:1px;flex-shrink:0;width:18px}
+.ci-item a{color:#444;font-weight:500}
+.ci-item a:hover{color:var(--green)}
+.social-row{display:flex;gap:8px}
+.soc-btn{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:17px;transition:transform .2s}
+.soc-btn:hover{transform:scale(1.1)}
+.soc-btn.instagram{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.soc-btn.whatsapp{background:var(--wa)}
+.soc-btn.phone{background:var(--green)}
+
+/* Form */
+.inquiry-form{flex:1;min-width:280px;background:#f8faf8;border-radius:16px;padding:24px;border:1px solid var(--border)}
+.form-group{margin-bottom:14px}
+.form-group label{display:block;font-size:12px;font-weight:600;color:#444;margin-bottom:5px}
+.form-group input,.form-group select,.form-group textarea{width:100%;border:1.5px solid var(--border);border-radius:10px;padding:10px 14px;font-family:'Poppins',sans-serif;font-size:13px;color:#1a1a1a;background:#fff;outline:none;transition:border .2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--green)}
+.form-group textarea{resize:vertical;min-height:80px}
+.form-success{display:none;margin-top:12px;padding:12px 14px;background:#e8f7ed;border:1px solid var(--green-mid);border-radius:10px;font-size:12.5px;color:var(--green);font-weight:500}
+.form-success i{margin-right:6px}
+.form-success.show{display:flex;align-items:center}
+
+/* ============ MODAL ============ */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:500;display:none;align-items:center;justify-content:center;padding:16px}
+.modal-overlay.open{display:flex}
+.modal{background:#fff;border-radius:20px;max-width:540px;width:100%;max-height:90vh;overflow-y:auto;position:relative;animation:modalIn .25s ease}
+@keyframes modalIn{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-close{position:sticky;top:12px;float:right;background:#f5f5f5;border:none;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:14px;color:#555;margin:12px 12px 0 0;display:flex;align-items:center;justify-content:center;transition:all .2s;z-index:10}
+.modal-close:hover{background:var(--green);color:#fff}
+.modal-inner{padding:20px 22px 24px;clear:both}
+.mi-img{width:100%;height:200px;background:#f8faf8;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:80px;margin-bottom:16px}
+.mi-tag{margin-bottom:8px}
+.mi-title{font-size:20px;font-weight:800;margin-bottom:4px}
+.mi-subtitle{font-size:13px;color:var(--muted);margin-bottom:10px}
+.mi-stars{display:flex;align-items:center;gap:6px;margin-bottom:14px}
+.mi-stars .stars{color:#f59e0b;font-size:15px}
+.mi-stars span{font-size:12px;color:var(--muted)}
+.mi-badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.mi-badge{background:var(--green-light);color:var(--green);font-size:10px;font-weight:600;padding:4px 10px;border-radius:20px;border:1px solid var(--green-mid)}
+.mi-section{margin-bottom:14px}
+.mi-section h4{font-size:13px;font-weight:700;color:#1a1a1a;margin-bottom:7px;padding-bottom:5px;border-bottom:1px solid #f0f0f0}
+.mi-section p,.mi-section li{font-size:12.5px;color:#444;line-height:1.6}
+.mi-section ul{padding-left:16px;display:flex;flex-direction:column;gap:3px}
+.mi-price{font-size:16px;font-weight:800;color:var(--green);margin-bottom:16px}
+.mi-price span{font-size:12px;color:var(--muted);font-weight:400;margin-left:4px}
+.mi-btns{display:flex;flex-direction:column;gap:8px}
+.mi-btns .btn-primary,.mi-btns .btn-wa{width:100%;justify-content:center}
+.mi-sizes{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.mi-size-btn{padding:6px 14px;border-radius:20px;border:1.5px solid var(--border);background:#fff;font-size:12px;font-weight:600;cursor:pointer;transition:all .2s;font-family:'Poppins',sans-serif;color:#555}
+.mi-size-btn.active,.mi-size-btn:hover{border-color:var(--green);background:var(--green-light);color:var(--green)}
+
+/* ============ CART DRAWER ============ */
+.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:400;display:none}
+.cart-overlay.open{display:block}
+.cart-drawer{position:fixed;right:0;top:0;bottom:0;width:320px;background:#fff;z-index:401;box-shadow:-8px 0 32px rgba(0,0,0,.15);transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column}
+.cart-drawer.open{transform:translateX(0)}
+.cart-header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--border)}
+.cart-header h3{font-size:16px;font-weight:700}
+.cart-header button{background:none;border:none;font-size:18px;cursor:pointer;color:#555}
+.cart-body{flex:1;overflow-y:auto;padding:16px}
+.cart-empty{text-align:center;color:var(--muted);font-size:13px;padding:32px 0}
+.cart-empty i{font-size:40px;color:#ddd;display:block;margin-bottom:10px}
+.cart-item{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid #f5f5f5}
+.ci-emoji{font-size:32px;flex-shrink:0}
+.ci-info{flex:1}
+.ci-name{font-size:13px;font-weight:700}
+.ci-desc{font-size:11px;color:var(--muted)}
+.ci-remove{background:none;border:none;color:#ccc;cursor:pointer;font-size:14px;padding:2px;transition:color .2s}
+.ci-remove:hover{color:#e53e3e}
+.cart-footer{padding:16px;border-top:1px solid var(--border)}
+@media(max-width:360px){.cart-drawer{width:100%}}
+
+/* ============ FOOTER ============ */
+.footer{background:#1a1a1a;color:#ccc;padding:40px 0 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 2fr;gap:32px;margin-bottom:32px}
+.footer-desc{font-size:12.5px;line-height:1.65;color:#aaa}
+.footer-col h4{color:#fff;font-size:13.5px;font-weight:700;margin-bottom:14px}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:8px}
+.footer-links li,.footer-links a{font-size:12.5px;color:#aaa;transition:color .2s}
+.footer-links a:hover{color:var(--wa)}
+.footer-links.contact-list li{display:flex;align-items:flex-start;gap:8px}
+.footer-links.contact-list i{font-size:13px;color:var(--green);margin-top:1px;flex-shrink:0;width:14px}
+.footer-bottom{border-top:1px solid #333;padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:12px;color:#666}
+.footer-bottom-links{display:flex;gap:16px}
+.footer-bottom-links a{color:#666;transition:color .2s}
+.footer-bottom-links a:hover{color:#fff}
+@media(max-width:768px){.footer-grid{grid-template-columns:1fr 1fr;gap:24px}}
+@media(max-width:480px){.footer-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column;text-align:center}}
+
+/* ============ FLOATING WA ============ */
+.floating-wa{position:fixed;bottom:78px;right:18px;width:52px;height:52px;background:var(--wa);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:26px;box-shadow:0 4px 18px rgba(37,211,102,.5);z-index:300;animation:pulse-wa 2.5s infinite}
+@keyframes pulse-wa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@media(min-width:769px){.floating-wa{bottom:24px}}
+
+/* ============ BOTTOM NAV (mobile) ============ */
+.bottom-nav{display:none;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--border);padding:6px 0 2px;z-index:250;box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+.bn-item{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:9.5px;font-weight:600;color:#888;flex:1;padding:4px 2px;cursor:pointer;transition:color .2s}
+.bn-item i{font-size:20px}
+.bn-item.active,.bn-item:hover{color:var(--green)}
+@media(max-width:768px){.bottom-nav{display:flex}}
+
+/* ============ ANIMATIONS ============ */
+.fade-up{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+
+
+
+
+/* ==========================
+ RESPONSIVE FIX FINAL
+========================== */
+
+html,
+body{
+overflow-x:hidden;
+width:100%;
+}
+
+/* Fix flex overflow only */
+.hero-inner,
+.why-inner,
+.inquiry-inner,
+.section-header{
+min-width:0;
+}
+
+/* CATEGORY FIX */
+.cat-grid{
+display:flex;
+justify-content:flex-start;
+gap:12px;
+overflow-x:auto;
+padding:4px 8px;
+scrollbar-width:none;
+}
+
+.cat-grid::-webkit-scrollbar{
+display:none;
+}
+
+/* Desktop keep original */
+.hero-visual{
+width:320px;
+height:280px;
+flex-shrink:0;
+}
+
+/* Mobile only */
+@media(max-width:768px){
+
+.hero-inner{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.hero-text{
+width:100%;
+}
+
+.hero-visual{
+width:100%;
+max-width:320px;
+height:220px;
+margin:auto;
+}
+
+.hero-circle{
+width:180px;
+height:180px;
+}
+
+.hero-animals{
+font-size:56px;
+right:20px;
+}
+
+.hero-animals-row span{
+font-size:26px;
+}
+.hero-circle{
+width:260px;
+height:260px;
+border-radius:50%;
+overflow:hidden;
+position:absolute;
+top:10px;
+right:0;
+background:#d4f0df;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.hero-main-img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:50%;
+}
+.products-grid{
+grid-template-columns:
+repeat(2,minmax(0,1fr));
+gap:10px;
+}
+
+.product-card{
+min-width:0;
+}
+
+.why-inner,
+.inquiry-inner{
+flex-direction:column;
+gap:24px;
+}
+
+.why-text,
+.why-stats,
+.inquiry-form{
+width:100%;
+min-width:0;
+}
+
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+/* Extra small devices */
+@media(max-width:420px){
+
+.hero-text h1{
+font-size:30px;
+}
+
+.hero-text h2{
+font-size:16px;
+}
+
+}
+
+/* CATEGORY FIX */
+
+.cat-grid{
+display:flex;
+justify-content:flex-start;
+gap:12px;
+overflow-x:auto;
+padding:4px 8px;
+scrollbar-width:none;
+-webkit-overflow-scrolling:touch;
+}
+
+.cat-grid::-webkit-scrollbar{
+display:none;
+}
+
+.cat-item{
+flex-shrink:0;
+min-width:75px;
+}
+
+/* WHY US FIX */
+
+.why-text,
+.why-stats{
+min-width:0;
+width:100%;
+}
+
+/* FORM FIX */
+
+.inquiry-form{
+min-width:0;
+width:100%;
+}
+
+/* PRODUCT FIX */
+
+.product-card{
+min-width:0;
+width:100%;
+}
+
+.pc-bottom{
+flex-direction:column;
+}
+
+.pc-wa,
+.pc-detail{
+width:100%;
+justify-content:center;
+}
+
+/* CART */
+
+.cart-drawer{
+max-width:100%;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero-inner{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.hero-visual{
+height:220px;
+margin:auto;
+}
+
+.hero-circle{
+width:180px;
+height:180px;
+}
+
+.hero-animals{
+font-size:55px;
+right:20px;
+}
+
+.hero-animals-row span{
+font-size:26px;
+}
+
+.products-grid{
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:10px;
+}
+
+.trust-strip{
+grid-template-columns:repeat(2,1fr);
+}
+
+.ts-item{
+padding:12px 8px;
+}
+
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+.why-inner,
+.inquiry-inner{
+flex-direction:column;
+gap:25px;
+}
+
+.section-header{
+flex-direction:column;
+}
+
+}
+
+
+/* SMALL PHONES */
+
+@media(max-width:420px){
+
+.hero-text h1{
+font-size:28px;
+}
+
+.hero-text h2{
+font-size:15px;
+}
+
+.products-grid{
+grid-template-columns:1fr 1fr;
+gap:8px;
+}
+
+.product-card{
+padding:10px;
+}
+
+.pc-name{
+font-size:12px;
+}
+
+.pc-desc{
+font-size:10px;
+}
+
+}
+
+
+.pc-img{
+height:170px;
+background:#f7f7f7;
+border-radius:18px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+overflow:hidden;
+padding:0;
+position:relative;
+}
+
+.product-image{
+max-width:90%;
+max-height:90%;
+
+object-fit:cover;
+
+transform:scale(1.6);
+
+transition:.4s;
+}
+
+.product-card:hover .product-image{
+transform:scale(1.75);
+}
+
+
+
+
+.mi-img{
+height:260px;
+background:#f7f7f7;
+
+border-radius:20px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+overflow:hidden;
+margin-bottom:20px;
+}
+
+.modal-product-img{
+width:100%;
+height:100%;
+
+object-fit:contain;
+
+transform:scale(1.4);
+
+transition:.4s;
+}
+
+.modal-product-img:hover{
+transform:scale(1.55);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:14px;
+padding:8px 0;
+}
+
+.site-logo{
+width:85px;
+height:auto;
+object-fit:contain;
+}
+
+.logo-text{
+display:flex;
+flex-direction:column;
+justify-content:center;
+line-height:1.1;
+}
+
+.brand{
+font-size:34px;
+font-weight:800;
+color:#111;
+}
+
+.tagline{
+font-size:13px;
+letter-spacing:4px;
+color:#777;
+margin-top:4px;
+}
+</style>
+<body>
+
+<!-- ============ TOP TRUST BAR ============ -->
+<div class="trust-bar">
+  <span><i class="fas fa-shield-halved"></i> Trusted by 5000+ Farmers &amp; Veterinary Experts</span>
+  <span class="trust-bar-right"><i class="fas fa-phone"></i> +91 7300007808</span>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+<a href="#" class="logo">
+
+    <img src="image/logo.jpg" class="site-logo">
+
+    <div class="logo-text">
+
+    </div>
+
+</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#products" class="nav-link">Products</a>
+      <a href="#categories" class="nav-link">Categories</a>
+      <a href="#about" class="nav-link">Why Us</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="nav-right">
+      <button class="nav-icon" id="searchToggle"><i class="fas fa-search"></i></button>
+      <button class="nav-icon cart-btn" id="cartBtn"><i class="fas fa-cart-shopping"></i><span class="cart-badge" id="cartCount">0</span></button>
+      <a href="https://wa.me/917300007808" class="nav-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+  <!-- Search Bar -->
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search products..." id="searchInput" autocomplete="off">
+    <button><i class="fas fa-search"></i></button>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge"><i class="fas fa-shield-halved"></i> Premium Quality Products</div>
+      <h1>Trusted Animal<br><span class="green">Health Solutions</span></h1>
+      <h2>for Better Livestock Care</h2>
+      <p>Premium veterinary medicines, feed supplements, injectables, and healthcare products for poultry, cattle, pets &amp; more.</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn-primary">View Products <i class="fas fa-arrow-right"></i></a>
+        <a href="https://wa.me/917300007808" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Inquiry</a>
+      </div>
+    </div>
+   
+  </div>
+  <!-- Trust Strip -->
+  <div class="trust-strip">
+    <div class="ts-item"><i class="fas fa-shield-halved"></i><div><b>Premium Quality</b><span>Certified Products</span></div></div>
+    <div class="ts-item"><i class="fas fa-award"></i><div><b>Expert Support</b><span>Veterinary Guidance</span></div></div>
+    <div class="ts-item"><i class="fas fa-truck-fast"></i><div><b>Fast Delivery</b><span>Pan India</span></div></div>
+    <div class="ts-item"><i class="fas fa-users"></i><div><b>Trusted by 5000+</b><span>Happy Farmers</span></div></div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="categories-section" id="categories">
+  <div class="container">
+    <div class="cat-grid">
+      <div class="cat-item" data-filter="cattle"><div class="cat-icon">🐄</div><span>Cattle Care</span></div>
+      <div class="cat-item" data-filter="poultry"><div class="cat-icon">🐔</div><span>Poultry Health</span></div>
+      <div class="cat-item" data-filter="pet"><div class="cat-icon">🐕</div><span>Pet Care</span></div>
+      <div class="cat-item" data-filter="injectable"><div class="cat-icon">💉</div><span>Injectables</span></div>
+      <div class="cat-item" data-filter="supplement"><div class="cat-icon">💊</div><span>Supplements</span></div>
+      <div class="cat-item" data-filter="dewormer"><div class="cat-icon">🪱</div><span>Dewormers</span></div>
+      <div class="cat-item" data-filter="antibiotic"><div class="cat-icon">🧬</div><span>Antibiotics</span></div>
+      <div class="cat-item" data-filter="all"><div class="cat-icon"><i class="fas fa-grid-2"></i></div><span>All Products</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="products-section" id="products">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-label">OUR PRODUCTS</div>
+        <div class="section-title">Premium Animal Health Products</div>
+      </div>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="ftab active" data-cat="all">All</button>
+        <button class="ftab" data-cat="cattle">Cattle</button>
+        <button class="ftab" data-cat="injectable">Injectables</button>
+        <button class="ftab" data-cat="supplement">Supplements</button>
+        <button class="ftab" data-cat="dewormer">Dewormers</button>
+        <button class="ftab" data-cat="antibiotic">Antibiotics</button>
+      </div>
+    </div>
+    <div class="products-grid" id="productsGrid"></div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="why-section" id="about">
+  <div class="container">
+    <div class="why-inner">
+      <div class="why-text">
+        <div class="section-label">WHY CHOOSE US</div>
+        <h2>We Care for Their Health<br>Like You Do</h2>
+        <ul class="why-list">
+          <li><i class="fas fa-circle-check"></i> High-quality &amp; effective products</li>
+          <li><i class="fas fa-circle-check"></i> Trusted by thousands of farmers across India</li>
+          <li><i class="fas fa-circle-check"></i> Expert veterinary support &amp; guidance</li>
+          <li><i class="fas fa-circle-check"></i> Affordable prices for every farmer</li>
+          <li><i class="fas fa-circle-check"></i> On-time delivery across India</li>
+          <li><i class="fas fa-circle-check"></i> 30+ years combined experience</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Learn More About Us <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="why-stats">
+        <div class="stat-card"><span class="stat-num">30+</span><span class="stat-label">Years of Experience</span></div>
+        <div class="stat-card"><span class="stat-num">5000+</span><span class="stat-label">Happy Customers</span></div>
+        <div class="stat-card"><span class="stat-num">21+</span><span class="stat-label">Products</span></div>
+        <div class="stat-card"><span class="stat-num">24/7</span><span class="stat-label">Expert Support</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-label" style="text-align:center;">TESTIMONIALS</div>
+    <h2 class="section-title" style="text-align:center; margin-bottom:28px;">What Our Customers Say</h2>
+    <div class="testimonials-wrap">
+      <button class="tslide-btn" id="tPrev"><i class="fas fa-chevron-left"></i></button>
+      <div class="testimonials-slider" id="testimonialsSlider">
+        <div class="tcard">
+          <div class="tquote"><i class="fas fa-quote-left"></i></div>
+          <p>"Excellent quality products! My livestock health has improved a lot after using their supplements. Highly recommended to all dairy farmers."</p>
+          <div class="tauthor"><div class="tavatar">R</div><div><b>Ramesh Patil</b><span>Dairy Farmer, Gujarat</span></div></div>
+        </div>
+        <div class="tcard">
+          <div class="tquote"><i class="fas fa-quote-left"></i></div>
+          <p>"Vetkey Cal 10000 has been a game changer for my dairy animals. Milk production improved significantly within weeks of use."</p>
+          <div class="tauthor"><div class="tavatar">S</div><div><b>Suresh Kumar</b><span>Cattle Farmer, Rajasthan</span></div></div>
+        </div>
+        <div class="tcard">
+          <div class="tquote"><i class="fas fa-quote-left"></i></div>
+          <p>"FS-20 Bolus helped in solving repeat breeding issues in my cattle. Conception rate improved remarkably. Great product!"</p>
+          <div class="tauthor"><div class="tavatar">M</div><div><b>Mahesh Yadav</b><span>Farmer, Haryana</span></div></div>
+        </div>
+        <div class="tcard">
+          <div class="tquote"><i class="fas fa-quote-left"></i></div>
+          <p>"Fast delivery, genuine products, and excellent customer support. Vetkey is my go-to for all veterinary needs."</p>
+          <div class="tauthor"><div class="tavatar">P</div><div><b>Priya Sharma</b><span>Pet Owner, Ahmedabad</span></div></div>
+        </div>
+      </div>
+      <button class="tslide-btn" id="tNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="t-dots" id="tDots"></div>
+  </div>
+</section>
+
+<!-- ============ INQUIRY FORM ============ -->
+<section class="inquiry-section" id="contact">
+  <div class="container">
+    <div class="inquiry-inner">
+      <div class="inquiry-text">
+        <div class="section-label">GET IN TOUCH</div>
+        <h2>Quick Product Inquiry</h2>
+        <p>Fill the form and our veterinary expert will contact you within 24 hours.</p>
+        <div class="contact-info">
+          <div class="ci-item"><i class="fas fa-phone"></i><a href="tel:+917300007808">+91 7300007808</a></div>
+          <div class="ci-item"><i class="fas fa-envelope"></i><a href="mailto:vetkeyanimalhealth@gmail.com">vetkeyanimalhealth@gmail.com</a></div>
+          <div class="ci-item"><i class="fas fa-location-dot"></i><span>3rd Floor, Chinubhai House, 7-B Amrutbaug Colony, Opp: Sardar Patel Stadium, Navrangpura, Ahmedabad – 380014</span></div>
+        </div>
+        <div class="social-row">
+          <a href="https://www.instagram.com/vetkey2023" target="_blank" class="soc-btn instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/917300007808" target="_blank" class="soc-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+          <a href="tel:+917300007808" class="soc-btn phone"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+      <form class="inquiry-form" id="inquiryForm">
+        <div class="form-group">
+          <label>Your Name *</label>
+          <input type="text" placeholder="Enter your name" required id="fname">
+        </div>
+        <div class="form-group">
+          <label>Mobile Number *</label>
+          <input type="tel" placeholder="+91 7300007808" required id="fmobile" pattern="[0-9]{10}">
+        </div>
+        <div class="form-group">
+          <label>Select Product *</label>
+          <select required id="fproduct">
+            <option value="">-- Select Product --</option>
+            <option>Fluniking (Flunixin Meglumine)</option>
+            <option>FS-20 Bolus</option>
+            <option>Vet Sacromix</option>
+            <option>DF-H (Dairy Farm-H)</option>
+            <option>UH Score</option>
+            <option>Rumenkey Bolus</option>
+            <option>Vetkey Cal 10000</option>
+            <option>MV Chelated Powder</option>
+            <option>Vetkey Gel</option>
+            <option>Key Liv</option>
+            <option>Plasma 3</option>
+            <option>Maxo-MP</option>
+            <option>Utro Key</option>
+            <option>Healkey Bolus</option>
+            <option>Keyocef-4 gm</option>
+            <option>Keyocef-4.5 gm (Tazo)</option>
+            <option>Huntworm Suspension</option>
+            <option>Huntworm Bolus</option>
+            <option>CYNOWIN</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message (Optional)</label>
+          <textarea placeholder="Tell us about your animal and requirement..." rows="3" id="fmessage"></textarea>
+        </div>
+        <button type="submit" class="btn-primary w100">Send Inquiry <i class="fas fa-paper-plane"></i></button>
+        <div class="form-success" id="formSuccess"><i class="fas fa-circle-check"></i> Thank you! Your inquiry has been sent. We'll contact you soon.</div>
+        <a href="https://wa.me/917300007808" class="btn-wa w100 mt8" target="_blank"><i class="fab fa-whatsapp"></i> Or WhatsApp Us Directly</a>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="logo" style="margin-bottom:12px;">
+          <div class="logo-icon"><i class="fas fa-plus"></i><span class="logo-paw">🐾</span></div>
+          <div class="logo-text"><span class="brand" style="color:#fff;">Animal Health</span><span class="tagline">SOLUTIONS</span></div>
+        </div>
+        <p class="footer-desc">Love, Care, and Healing in Every Dose. Your trusted partner in veterinary health, providing quality products for pets and livestock.</p>
+        <div class="social-row" style="margin-top:12px;">
+          <a href="https://www.instagram.com/vetkey2023" target="_blank" class="soc-btn instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/917300007808" target="_blank" class="soc-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul class="footer-links">
+          <li><a href="#products">Cattle Supplements</a></li>
+          <li><a href="#products">Injectables</a></li>
+          <li><a href="#products">Dewormers</a></li>
+          <li><a href="#products">Antibiotics</a></li>
+          <li><a href="#products">Liver Tonics</a></li>
+          <li><a href="#products">Bolus Range</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-links contact-list">
+          <li><i class="fas fa-phone"></i><a href="tel:+917300007808">+91 7300007808</a></li>
+          <li><i class="fas fa-envelope"></i><a href="mailto:vetkeyanimalhealth@gmail.com">vetkeyanimalhealth@gmail.com</a></li>
+          <li><i class="fas fa-location-dot"></i><span>3rd Floor, Chinubhai House, Navrangpura, Ahmedabad – 380014</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Vetkey Animal Health Solutions. All rights reserved.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">FAQ</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ PRODUCT MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="productModal">
+    <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+    <div class="modal-inner" id="modalInner"></div>
+  </div>
+</div>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header"><h3>Inquiry Cart</h3><button id="cartClose"><i class="fas fa-times"></i></button></div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-footer" id="cartFooter" style="display:none;">
+    <a href="#" id="waCartBtn" class="btn-primary w100"><i class="fab fa-whatsapp"></i> Inquire via WhatsApp</a>
+  </div>
+</div>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/917300007808" class="floating-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<!-- Bottom Nav (mobile) -->
+<nav class="bottom-nav">
+  <a href="#home" class="bn-item active"><i class="fas fa-home"></i><span>Home</span></a>
+  <a href="#products" class="bn-item"><i class="fas fa-box"></i><span>Products</span></a>
+  <a href="#categories" class="bn-item"><i class="fas fa-grid-2"></i><span>Categories</span></a>
+  <a href="#about" class="bn-item"><i class="fas fa-circle-info"></i><span>About</span></a>
+  <a href="#contact" class="bn-item"><i class="fas fa-envelope"></i><span>Contact</span></a>
+</nav>
+
+
+<script>
+/* ============ PRODUCT DATA (from vetkeyanimalhealth.in) ============ */
+const products = [
+  {
+    id: 1,
+    name: "Fluniking",
+    subtitle: "(Flunixin Meglumine)",
+    category: "injectable",
+    tag: "Injectables",
+     image:"image/fluniking.jpg",
+  shortDesc: "Perfect choice of NSAID for fast relief from pain, fever & inflammation.",
+    price: "₹65 / 30ml vial | ₹200 / 100ml vial",
+    description: "Fluniking (Flunixin Meglumine) is a powerful non-steroidal anti-inflammatory drug (NSAID) for veterinary use. Provides fast and effective relief from pain, fever, and inflammation in livestock.",
+    benefits: [
+      "Anti-inflammatory and analgesic properties",
+      "Reduces fever, pain, and inflammation",
+      "Anti-pyretic action",
+      "Fast acting formula"
+    ],
+    dosage: "Large animals: 15–20ml IM | Calf, Sheep & Goat: 1ml / 10kg B.W. IM | Dog: 0.5ml / 10kg B.W. IM — or as directed by the veterinarian.",
+    packing: "Available in 30ml vial & 100ml vial",
+    composition: "Flunixin Meglumine"
+  },
+  {
+    id: 2,
+    name: "FS-20 Bolus",
+    subtitle: "Fertility & Productivity Booster",
+    category: "supplement",
+    tag: "Supplement",
+      image:"image/fs20.jpg",
+    shortDesc: "To improve fertility and productivity. Prevents repeat breeding, Anoestrus and silent heat.",
+    price: "₹450 per Box",
+    description: "FS-20 Bolus is a specialized supplement designed to improve fertility, reproductive performance, and overall productivity in cattle and buffaloes.",
+    benefits: [
+      "Prevents repeat breeding, Anoestrus and silent heat",
+      "Improves conception rate",
+      "Helps in early maturity of animals",
+      "Fastens involution of uterus"
+    ],
+    dosage: "1–2 bolus per animal depending upon the severity and condition of the animal.",
+    packing: "Available in packing of 10×2 strips per box.",
+    composition: "Herbal fertility blend with essential minerals"
+  },
+  {
+    id: 3,
+    name: "Vet Sacromix",
+    subtitle: "Probiotic, Prebiotic & Enzyme Blend",
+    category: "supplement",
+    tag: "Supplement",
+      image:"image/vetsacromix.jpg",
+    shortDesc: "Unique combination of probiotics, prebiotics, enzymes, vitamins & minerals for rumen health & immunity.",
+    price: "₹450 / box",
+    description: "Vet Sacromix is a comprehensive blend of probiotics, prebiotics, enzymes, vitamins, and minerals formulated to maintain optimal rumen health and improve overall animal immunity and productivity.",
+    benefits: [
+      "Improves feed digestion & utilization",
+      "Improves milk production and fat content",
+      "Improves body growth and weight gain",
+      "Improves intestinal health & feed conversion ratio",
+      "Improves immunity",
+      "Supportive therapy in Diarrhoea",
+      "Prevention of ruminal acidosis"
+    ],
+    dosage: "Cattle & Buffaloes: 30–50gm daily mixed with feed | Sheep & Goats: 5–10gm daily.",
+    packing: "Available in 300 GM",
+    composition: "Probiotics, Prebiotics, Enzymes, Vitamins & Minerals"
+  },
+  {
+    id: 4,
+    name: "DF-H",
+    subtitle: "Dairy Farm-H — Udder Health",
+    category: "cattle",
+    tag: "Cattle Care",
+      image:"image/df-h.jpg",
+    shortDesc: "Ensure udder health, immunity and maximum productivity. Prevents Mastitis.",
+    price: "₹902 / 500ml | ₹1640 / 1 Litre",
+    description: "DF-H (Dairy Farm-H) is a specialized liquid supplement designed to promote udder health, prevent mastitis, and maximize milk productivity in dairy animals.",
+    benefits: [
+      "Better Udder Growth and Health",
+      "Improves Milk production & Milk Quality",
+      "Improves Immunity and Prevents chances of Mastitis",
+      "Stops Leaky Teat Problem",
+      "Strengthens Teat Sphincter Muscles and Udder Tissue"
+    ],
+    dosage: "Cattle & Buffaloes: 10–20ml daily | Horse: 15ml daily | Sheep & Goats: 5–10ml orally | Poultry: 5–10ml / 100 birds daily.",
+    packing: "Available in liquid 500ml & 1 Litre bottles.",
+    composition: "Herbal galactogogues with essential vitamins and minerals"
+  },
+  {
+    id: 5,
+    name: "UH Score",
+    subtitle: "Milk pH Balancer",
+    category: "cattle",
+    tag: "Cattle Care",
+      image:"image/uhscore.jpg",
+    shortDesc: "A milk pH balancer. Controls subclinical mastitis and increases milk yield.",
+    price: "₹400 / box",
+    description: "UH Score is an advanced milk pH balancer designed to control subclinical mastitis, improve udder immunity, and increase milk yield in dairy cattle and buffaloes.",
+    benefits: [
+      "Controls subclinical mastitis",
+      "Adjunct with antibiotic therapy",
+      "Protects Udder and increases udder immunity",
+      "Increases Milk yield"
+    ],
+    dosage: "Cattle & Buffaloes: 60gm daily for 3–5 days | Sheep & Goats: 15–20gm daily for 3–5 days.",
+    packing: "Pack sizes: 5×60gm sachet.",
+    composition: "pH balancing minerals and udder health formula"
+  },
+  {
+    id: 6,
+    name: "Rumenkey Bolus",
+    subtitle: "Probiotics & Enzyme Bolus",
+    category: "supplement",
+    tag: "Supplement",
+      image:"image/rumenkey.jpg",
+    shortDesc: "Probiotics and enzyme concentrated bolus. Rumen stimulant for indigestion, bloat, acidosis.",
+    price: "₹68 / strip",
+    description: "Rumenkey Bolus is a concentrated probiotic and enzyme bolus designed to restore rumen microflora, stimulate appetite, and provide quick relief from digestive disorders in cattle and buffaloes.",
+    benefits: [
+      "Stimulates appetite and improves feed intake",
+      "Enhances milk production and weight gain",
+      "Quick relief from indigestion and bloat",
+      "Improves overall health and productivity",
+      "Restores rumen microflora and proper rumen motility"
+    ],
+    dosage: "Cattle & Buffaloes: 1–2 bolus twice daily | Sheep & Goats: ½–1 bolus twice daily.",
+    packing: "Available in 1×4 Bolus strip.",
+    composition: "Probiotics, enzymes, and essential minerals"
+  },
+  {
+    id: 7,
+    name: "Vetkey Cal 10000",
+    subtitle: "Chelated Calcium Suspension",
+    category: "cattle",
+    tag: "Cattle Care",
+      image:"image/vetkeycal.jpg",
+    shortDesc: "Chelated Suspension of calcium, phosphorus, vitamins with chelated minerals & herbal galactogogues.",
+    price: "₹310/L | ₹490/2L | ₹1200/5L | ₹2200/10L | ₹5100/20L",
+    description: "Vetkey Cal 10000 is a high-potency chelated calcium supplement enriched with phosphorus, Vitamin D3, and herbal galactogogues. Prevents milk fever, hypocalcemia, and supports dairy animal health.",
+    benefits: [
+      "Ensures strong bones and teeth",
+      "Improves milk yield and quality",
+      "Reduces chances of milk fever and post-parturition complications",
+      "Supports better fertility and reproductive health",
+      "Extra strength during pregnancy and lactation"
+    ],
+    dosage: "Cattle & Buffaloes: 50–100ml daily | Sheep & Goats: 20–30ml daily. Can be given directly or mixed with feed/water.",
+    packing: "Available in 1L, 2L, 5L, 10L & 20L.",
+    composition: "Calcium Carbonate, Vitamin D3, Phosphorus, Magnesium, Zinc & Herbal Galactogogues"
+  },
+  {
+    id: 8,
+    name: "MV Chelated Powder",
+    subtitle: "Minerals & Vitamins Supplement",
+    category: "supplement",
+    tag: "Supplement",
+      image:"image/mvchelated.jpg",
+    shortDesc: "Balanced minerals & vitamins supplement for improved animal health, milk production and reproduction.",
+    price: "₹390/1kg | ₹1240/4kg | ₹1390/8kg | ₹6500/25kg",
+    description: "MV Chelated Powder is a comprehensive chelated minerals and vitamins supplement designed to improve reproductive performance, milk production, immunity, and overall livestock health.",
+    benefits: [
+      "Timely Heat & Improved Conception Rate",
+      "Reduces Chances of Early Embryonic Death",
+      "Improves Milk Production & Reproduction",
+      "Improves Immunity & General Health",
+      "Promotes growth in Calf, Heifer, Pig, Sheep & Goat"
+    ],
+    dosage: "Cattle & Buffaloes: 50–100gm daily mixed with feed | Sheep & Goats: 20–30gm daily | Poultry: 1–2kg per ton of feed.",
+    packing: "Pack sizes: 1kg / 4kg / 8kg / 25kg (powder form).",
+    composition: "Chelated Minerals & Vitamins complex"
+  },
+  {
+    id: 9,
+    name: "Vetkey Gel",
+    subtitle: "Calcium-Phosphorus Gel",
+    category: "cattle",
+    tag: "Cattle Care",
+      image:"image/vetkeygel.jpg",
+    shortDesc: "Liquid supplement of calcium, phosphorus, magnesium, vitamins D3 & B12 with herbal extracts.",
+    price: "₹260 / pcs",
+    description: "Vetkey Gel is a ready-to-use calcium and mineral gel supplement for livestock. Provides quick relief from milk fever, hypocalcemia, weakness, and bone disorders during calving.",
+    benefits: [
+      "Improves milk production & quality",
+      "Prevention of milk fever & hypocalcaemia",
+      "Improves immunity",
+      "Quick relief during calving",
+      "Helps in preventing stress and metabolic disorders"
+    ],
+    dosage: "Cattle & Buffaloes: 1 tube orally at the time of calving, followed by 1 tube after 12 hours (or as advised by veterinarian).",
+    packing: "Common size: 300ml tube (disposable pack).",
+    composition: "Calcium, Phosphorus, Magnesium, Vitamin D3, Vitamin B12 & Herbal Extracts"
+  },
+  {
+    id: 10,
+    name: "Key Liv",
+    subtitle: "Liver Tonic & Protector",
+    category: "supplement",
+    tag: "Supplement",
+      image:"image/keyliv.jpg",
+    shortDesc: "Liver tonic and protector formulated to improve liver function, digestion, and overall health.",
+    price: "₹190 / 500ml | ₹320 / 1L | ₹1200 / 5L",
+    description: "Key Liv is a natural liver tonic and stimulant formulated to improve liver metabolism, enhance appetite, promote detoxification, and boost milk production in livestock.",
+    benefits: [
+      "Improves liver metabolism and regeneration",
+      "Enhances appetite and digestion",
+      "Promotes detoxification and protects liver cells",
+      "Boosts milk production and animal performance",
+      "Restores normal liver enzyme activity"
+    ],
+    dosage: "Large Animals (Cattle, Buffaloes, Horses): 50–100ml daily | Small Animals (Sheep, Goats, Dogs, Cats): 10–20ml daily.",
+    packing: "Available in 500ml, 1 Ltr, 5 Ltr.",
+    composition: "Herbal liver protective and stimulant blend"
+  },
+  {
+    id: 11,
+    name: "Plasma 3",
+    subtitle: "Malt-Based Iron & Vitamin Tonic",
+    category: "supplement",
+    tag: "Supplement",
+      image:"image/plasma.jpg",
+    shortDesc: "Malt-based iron, calcium, vitamin tonic to enhance immunity, support recovery and promote health.",
+    price: "₹205 / 500gm | ₹395 / 1kg | ₹900 / 2.5kg",
+    description: "Plasma 3 is a high-quality malt-based supplement rich in iron, calcium, vitamins, and amino acids, designed to prevent anemia, improve immunity, and support animal recovery from illness.",
+    benefits: [
+      "Helps in Weight Gain & General Growth",
+      "Prevents Anemia, Pica & Red Water",
+      "Prevents Weakness, Fatigue & Lethargy",
+      "During Injury, Surgery or Trauma",
+      "Postpartum Bleeding support",
+      "Reduces Chance of Prolapse",
+      "Effective in Protozoal Diseases (Theileriosis & Babesiosis)"
+    ],
+    dosage: "Large Animals: 50–100gm daily | Small Animals: 10–20gm daily. Or as advised by the veterinarian.",
+    packing: "Available in 500gm, 1kg, 2.5kg.",
+    composition: "Iron, Calcium, Vitamins, Amino Acids & Malt base"
+  },
+  {
+    id: 12,
+    name: "Maxo-MP",
+    subtitle: "Meloxicam & Paracetamol Injection",
+    category: "injectable",
+    tag: "Injectables",
+    image:"image/maxo.jpg",
+    shortDesc: "The sure cure in pain, inflammation and fever. Meloxicam & Paracetamol combination injection.",
+    price: "₹65 / 30ml | ₹200 / 100ml",
+    description: "Maxo-MP is a powerful combination injection of Meloxicam and Paracetamol for veterinary use. Provides fast, effective relief from pain, fever, and inflammation in all livestock.",
+    benefits: [
+      "Fast relief from pain, fever & lameness",
+      "Effective in bronchitis and pneumonia",
+      "Indicated for mastitis treatment",
+      "Controls pyrexia of unknown origin",
+      "Dual action — NSAID + analgesic"
+    ],
+    dosage: "Large animals: 15–20ml IM | Calf, Sheep & Goat: 1ml / 10kg B.W. IM | Dog: 0.5ml / 10kg B.W. IM — or as directed by the veterinarian.",
+    packing: "Available in 30ml vial & 100ml vial.",
+    composition: "Meloxicam & Paracetamol Injection"
+  },
+  {
+    id: 13,
+    name: "Utro Key",
+    subtitle: "Superior Ecobolic with Herbal Advantages",
+    category: "cattle",
+    tag: "Cattle Care",
+    image: "image/utrokey.jpg",
+    shortDesc: "Superior ecobolic with herbal advantages. Increases uterine muscle strength and prevents repeat breeding.",
+    price: "₹190 / 500ml | ₹330 / 1L",
+    description: "Utro Key is a herbal ecobolic supplement that strengthens uterine muscle, ensures timely expulsion of placenta after parturition, restores milk production, and prevents anoestrus and repeat breeding.",
+    benefits: [
+      "Increases muscle strength in uterus",
+      "Timely expulsion of placenta after parturition",
+      "Restores milk production",
+      "Prevents Anoestrus & Repeat Breeding"
+    ],
+    dosage: "Cattle: 100ml daily | Sheep & Goats: 30–50ml daily | Mares: 50–100ml daily.",
+    packing: "Available in 500ml & 1 Ltr.",
+    composition: "Herbal ecobolic blend with uterine tonics"
+  },
+  {
+    id: 14,
+    name: "Healkey Bolus",
+    subtitle: "Wound Healing Agent",
+    category: "supplement",
+    tag: "Supplement",
+    image: "image/healkey.jpg",
+    shortDesc: "Specialized supplement supporting healing and recovery from injuries and surgeries.",
+    price: "₹90 / strip",
+    description: "Healkey Bolus is a specialized wound healing agent for veterinary use. Accelerates tissue repair, reduces inflammation and swelling, prevents secondary infections, and promotes healthy skin growth.",
+    benefits: [
+      "Accelerates wound healing",
+      "Reduces inflammation, swelling, and pain",
+      "Prevents secondary infections",
+      "Restores skin integrity and promotes healthy tissue growth"
+    ],
+    dosage: "Large Animals: 2 bolus twice a day for 5 days | Small Animals: 1–½ bolus twice a day for 5 days.",
+    packing: "Available in 4 Bolus × 5 strips.",
+    composition: "Wound healing minerals and vitamins"
+  },
+  {
+    id: 15,
+    name: "Keyocef-4 gm",
+    subtitle: "3rd Gen Cephalosporin Antibiotic",
+    category: "antibiotic",
+    tag: "Antibiotic",
+    image: "image/keyocef4.jpg",
+    shortDesc: "3rd generation broad spectrum cephalosporin antibiotic for veterinary use.",
+    price: "₹300 / vial",
+    description: "Keyocef-4gm is a 3rd generation broad spectrum cephalosporin antibiotic for veterinary use. Provides high efficacy in severe, mixed, and resistant bacterial infections in livestock.",
+    benefits: [
+      "Broad-spectrum against gram-positive and gram-negative bacteria",
+      "High efficacy in severe and resistant infections",
+      "No underdose risk",
+      "Safe and well tolerated in animals"
+    ],
+    dosage: "10–15mg/kg body weight, IM/IV routes — or as directed by the veterinarian.",
+    packing: "Available in 4gm vials. Also available in 1gm vial.",
+    composition: "Cefotaxime / Ceftriaxone Sodium 4gm"
+  },
+  {
+    id: 16,
+    name: "Keyocef-4.5 gm",
+    subtitle: "Ceftriaxone + Tazobactam",
+    category: "antibiotic",
+    tag: "Antibiotic",
+    image: "image/keyocef4.5.jpg",
+    shortDesc: "Powerful synergistic combination of Ceftriaxone & Tazobactam. Higher potency for severe infections.",
+    price: "₹470 / vial",
+    description: "Keyocef-Tazo 4.5gm is a powerful synergistic combination of Ceftriaxone and Tazobactam, offering enhanced coverage and higher potency for severe bacterial infections in livestock.",
+    benefits: [
+      "Broad-spectrum activity against gram-positive and gram-negative bacteria",
+      "High efficacy in severe, mixed, and resistant infections",
+      "Beta-lactamase inhibitor — overcomes resistance",
+      "Safe and well tolerated in animals"
+    ],
+    dosage: "10–15mg/kg body weight, IM/IV routes — or as directed by the veterinarian.",
+    packing: "Available in 4.5gm vial.",
+    composition: "Ceftriaxone 4gm + Tazobactam 500mg"
+  },
+  {
+    id: 17,
+    name: "Huntworm Suspension",
+    subtitle: "Anthelmintic Suspension",
+    category: "dewormer",
+    tag: "Dewormer",
+    image: "image/huntwormsuspenssion.jpg",
+    shortDesc: "Broad spectrum endo & ecto parasiticidal. Controls nematodal, cestodal and trematodal infestations.",
+    price: "₹60 / pcs (30ml)",
+    description: "Huntworm Suspension is a broad-spectrum anthelmintic designed to eliminate internal and external parasites in livestock, improving milk production and weight gain.",
+    benefits: [
+      "Easy to administer",
+      "Broad spectrum endo & ecto parasiticidal",
+      "Improves milk production and weight gain",
+      "Controls ticks, lice, mites"
+    ],
+    dosage: "Cattle & Buffaloes: 60–90ml | Calf: 15–30ml | Sheep & Goats: 2–3ml per 10kg body weight — or as directed by the veterinarian.",
+    packing: "Available in 30ml pack.",
+    composition: "Albendazole IP 25mg + Ivermectin IP 1mg per ml"
+  },
+  {
+    id: 18,
+    name: "Huntworm Bolus",
+    subtitle: "Broad Spectrum Anthelmintic Bolus",
+    category: "dewormer",
+    tag: "Dewormer",
+    image: "image/huntwormbolus.jpg",
+    shortDesc: "Effective anthelmintic bolus for roundworm, fascioliasis and amphistomiasis in cattle & buffaloes.",
+    price: "₹120 / bolus (6gm)",
+    description: "Huntworm Bolus is an effective anthelmintic formulated to eliminate internal parasites including roundworms, liver flukes, and rumen flukes, improving overall livestock health and productivity.",
+    benefits: [
+      "Easy to administer",
+      "Broad spectrum endoparasiticidal",
+      "Improves milk production and weight gain",
+      "Effective against Fascioliasis & Amphistomiasis"
+    ],
+    dosage: "Cattle & Buffaloes: 1 bolus per 400kg body weight — or as directed by the veterinarian.",
+    packing: "Available in 1 bolus pack (6gm).",
+    composition: "Levamisole Hydrochloride IP 2000mg + Oxyclozanide IP 4000mg per bolus"
+  },
+
+  { 
+    id: 19,
+    name: "CYNOWIN Injection",
+    subtitle: "Butaphosphan & Cyanocobalamin Injection",
+    category: "injectable",
+    tag: "Injection",
+    image: "image/cynowin.jpg",
+
+    shortDesc: "Vital energy and B-Vitamin support injection for rapid recovery, fertility and livestock productivity.",
+
+    price: "₹490 / 100ml",
+
+    description: "CYNOWIN is a veterinary injectable formulation containing Butaphosphan and Cyanocobalamin (Vitamin B12). It supports animal vitality, recovery, energy metabolism, lactation and fertility.",
+
+    benefits: [
+      "Supports rapid recovery",
+      "Improves animal vitality",
+      "Enhances fertility",
+      "Supports lactation",
+      "Energy & B-Vitamin support"
+    ],
+
+    dosage: "As directed by the veterinarian.",
+
+    packing: "Available in 100ml vial.",
+
+    composition: "Butaphosphan 100mg + Cyanocobalamin IP 50mcg per ml"
+},
+  
+];
+
+/* ============ APP STATE ============ */
+let cart = [];
+let currentFilter = "all";
+let activeTestimonial = 0;
+
+/* ============ INIT ============ */
+document.addEventListener("DOMContentLoaded", () => {
+  renderProducts("all");
+  renderTestimonialDots();
+  initEventListeners();
+  initScrollAnimations();
+  initBottomNav();
+});
+
+/* ============ RENDER PRODUCTS ============ */
+function renderProducts(filter) {
+  const grid = document.getElementById("productsGrid");
+  grid.innerHTML = "";
+  const filtered = filter === "all" ? products : products.filter(p => p.category === filter);
+  filtered.forEach((p, i) => {
+    const card = document.createElement("div");
+    card.className = "product-card fade-up";
+    card.style.animationDelay = `${i * 0.04}s`;
+    card.innerHTML = `
+      <button class="pc-cart" title="Add to inquiry" onclick="event.stopPropagation(); addToCart(${p.id})">
+        <i class="fas fa-plus"></i>
+      </button>
+        <div class="pc-img">
+
+        <img
+          src="${p.image}"
+          alt="${p.name}"
+          class="product-image"
+        >
+
+    </div>
+
+      <span class="pc-tag tag-${p.category}">${p.tag}</span>
+      <div class="pc-name">${p.name}</div>
+      <div class="pc-desc">${p.shortDesc}</div>
+      <div class="pc-price">${p.price.split("|")[0]}</div>
+      <div class="pc-bottom">
+        <div class="pc-wa" onclick="event.stopPropagation(); waInquiry('${p.name}')">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </div>
+        <div class="pc-detail" onclick="openModal(${p.id})">
+          <i class="fas fa-eye"></i> Details
+        </div>
+      </div>
+    `;
+    card.addEventListener("click", () => openModal(p.id));
+    grid.appendChild(card);
+    setTimeout(() => card.classList.add("visible"), 50 + i * 40);
+  });
+}
+
+/* ============ FILTER ============ */
+function initFilterTabs() {
+  document.querySelectorAll(".ftab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".ftab").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderProducts(btn.dataset.cat);
+    });
+  });
+}
+
+/* ============ CATEGORY CLICKS ============ */
+function initCategories() {
+  document.querySelectorAll(".cat-item").forEach(item => {
+    item.addEventListener("click", () => {
+      const f = item.dataset.filter;
+      document.querySelectorAll(".cat-item").forEach(c => c.classList.remove("active"));
+      item.classList.add("active");
+      document.getElementById("products").scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => {
+        document.querySelectorAll(".ftab").forEach(b => {
+          b.classList.remove("active");
+          if (b.dataset.cat === f) b.classList.add("active");
+        });
+        renderProducts(f);
+      }, 400);
+    });
+  });
+}
+
+/* ============ MODAL ============ */
+function openModal(id) {
+  const p = products.find(x => x.id === id);
+  if (!p) return;
+  const sizeOptions = p.price.includes("|")
+    ? `<div class="mi-sizes">${p.price.split("|").map((s,i) => `<button class="mi-size-btn${i===0?' active':''}" onclick="selectSize(this)">${s.trim()}</button>`).join("")}</div>`
+    : `<div class="mi-price">${p.price}</div>`;
+
+  document.getElementById("modalInner").innerHTML = `
+   <div class="mi-img">
+
+<img
+ src="${p.image}"
+ alt="${p.name}"
+ class="modal-product-img"
+>
+
+</div>
+    <div class="mi-tag"><span class="pc-tag tag-${p.category}">${p.tag}</span></div>
+    <div class="mi-title">${p.name} <small style="font-size:13px;color:#888;font-weight:400">${p.subtitle}</small></div>
+    <div style="color:#666;font-size:12.5px;margin-bottom:10px;">${p.shortDesc}</div>
+    <div class="mi-stars"><span class="stars">★★★★★</span><span>4.8 (Reviews)</span><span style="color:var(--green);font-weight:700;margin-left:auto;">✔ In Stock</span></div>
+    <div class="mi-badges">
+      <span class="mi-badge"><i class="fas fa-shield-halved"></i> Premium Quality</span>
+      <span class="mi-badge"><i class="fas fa-stethoscope"></i> Vet Recommended</span>
+      <span class="mi-badge"><i class="fas fa-leaf"></i> Safe & Effective</span>
+    </div>
+    <div class="mi-section">
+      <h4>Product Description</h4>
+      <p>${p.description}</p>
+    </div>
+    <div class="mi-section">
+      <h4>Key Benefits</h4>
+      <ul>${p.benefits.map(b => `<li><i class="fas fa-check" style="color:var(--green);margin-right:6px;"></i>${b}</li>`).join("")}</ul>
+    </div>
+    <div class="mi-section">
+      <h4>Composition</h4>
+      <p>${p.composition}</p>
+    </div>
+    <div class="mi-section">
+      <h4>Dosage & Administration</h4>
+      <p>${p.dosage}</p>
+    </div>
+    <div class="mi-section">
+      <h4>Packaging Size</h4>
+      ${sizeOptions}
+    </div>
+    <div class="mi-btns">
+      <a href="#" class="btn-primary" onclick="addToCart(${p.id}); return false;"><i class="fas fa-plus"></i> Add to Inquiry</a>
+      <a href="${waProductLink(p)}" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Inquiry</a>
+    </div>
+  `;
+  document.getElementById("modalOverlay").classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+
+function selectSize(btn) {
+  btn.closest(".mi-sizes").querySelectorAll(".mi-size-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+}
+
+function closeModal() {
+  document.getElementById("modalOverlay").classList.remove("open");
+  document.body.style.overflow = "";
+}
+
+function waProductLink(p) {
+  const msg = encodeURIComponent(`Hello Vetkey Animal Health! I'm interested in *${p.name}* (${p.subtitle}). Please provide more details and pricing.\n\nPrice: ${p.price.split("|")[0]}`);
+  return `https://wa.me/917300007808?text=${msg}`;
+}
+
+function waInquiry(name) {
+  const msg = encodeURIComponent(`Hello Vetkey Animal Health! I'm interested in *${name}*. Please provide details and pricing.`);
+  window.open(`https://wa.me/917300007808?text=${msg}`, "_blank");
+}
+
+/* ============ CART ============ */
+function addToCart(id) {
+  const p = products.find(x => x.id === id);
+  if (!p) return;
+  if (cart.find(c => c.id === id)) return; // no duplicates
+  cart.push(p);
+  updateCartUI();
+  showCartToast(p.name);
+}
+
+function removeFromCart(id) {
+  cart = cart.filter(c => c.id !== id);
+  updateCartUI();
+  renderCartBody();
+}
+
+function updateCartUI() {
+  const count = cart.length;
+  document.getElementById("cartCount").textContent = count;
+  document.getElementById("cartCount").style.display = count > 0 ? "flex" : "none";
+}
+
+function renderCartBody() {
+  const body = document.getElementById("cartBody");
+  const footer = document.getElementById("cartFooter");
+  if (cart.length === 0) {
+    body.innerHTML = `<div class="cart-empty"><i class="fas fa-cart-shopping"></i>Your inquiry cart is empty.<br>Add products to inquire via WhatsApp.</div>`;
+    footer.style.display = "none";
+    return;
+  }
+  footer.style.display = "block";
+  body.innerHTML = cart.map(p => `
+    <div class="cart-item">
+      <div class="ci-emoji">${p.emoji}</div>
+      <div class="ci-info">
+        <div class="ci-name">${p.name}</div>
+        <div class="ci-desc">${p.price.split("|")[0]}</div>
+      </div>
+      <button class="ci-remove" onclick="removeFromCart(${p.id})"><i class="fas fa-times"></i></button>
+    </div>
+  `).join("");
+  // WhatsApp cart button
+  const names = cart.map(p => `• ${p.name}`).join("\n");
+  const msg = encodeURIComponent(`Hello Vetkey Animal Health! I'm interested in the following products:\n\n${names}\n\nPlease provide pricing and details.`);
+  document.getElementById("waCartBtn").href = `https://wa.me/917300007808?text=${msg}`;
+  document.getElementById("waCartBtn").target = "_blank";
+}
+
+function showCartToast(name) {
+  const t = document.createElement("div");
+  t.style.cssText = "position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#1a8f3c;color:#fff;padding:10px 20px;border-radius:20px;font-size:12.5px;font-weight:600;z-index:999;box-shadow:0 4px 14px rgba(0,0,0,.2);animation:fadeUp .3s ease;white-space:nowrap";
+  t.innerHTML = `<i class="fas fa-check" style="margin-right:6px;"></i>${name} added to inquiry`;
+  document.body.appendChild(t);
+  setTimeout(() => t.remove(), 2500);
+}
+
+/* ============ TESTIMONIALS ============ */
+function renderTestimonialDots() {
+  const cards = document.querySelectorAll(".tcard");
+  const dots = document.getElementById("tDots");
+  dots.innerHTML = "";
+  cards.forEach((_, i) => {
+    const d = document.createElement("div");
+    d.className = "t-dot" + (i === 0 ? " active" : "");
+    d.addEventListener("click", () => goTestimonial(i));
+    dots.appendChild(d);
+  });
+}
+
+function goTestimonial(i) {
+  const cards = document.querySelectorAll(".tcard");
+  if (i < 0) i = cards.length - 1;
+  if (i >= cards.length) i = 0;
+  activeTestimonial = i;
+  const slider = document.getElementById("testimonialsSlider");
+  slider.scrollTo({ left: i * slider.offsetWidth, behavior: "smooth" });
+  document.querySelectorAll(".t-dot").forEach((d, j) => d.classList.toggle("active", j === i));
+}
+
+/* ============ SEARCH ============ */
+function initSearch() {
+  const input = document.getElementById("searchInput");
+  const results = document.getElementById("searchResults");
+  input.addEventListener("input", () => {
+    const q = input.value.toLowerCase().trim();
+    if (!q) { results.classList.remove("open"); return; }
+    const matches = products.filter(p =>
+      p.name.toLowerCase().includes(q) ||
+      p.shortDesc.toLowerCase().includes(q) ||
+      p.tag.toLowerCase().includes(q)
+    ).slice(0, 6);
+    if (!matches.length) { results.classList.remove("open"); return; }
+    results.innerHTML = matches.map(p => `
+      <div class="sr-item" onclick="openModal(${p.id}); closeSearch();">
+        <span class="sr-icon">${p.emoji}</span>
+        <div>
+          <b style="font-size:13px;">${p.name}</b>
+          <div style="font-size:11px;color:#888;">${p.tag}</div>
+        </div>
+      </div>
+    `).join("");
+    results.classList.add("open");
+  });
+  document.addEventListener("click", e => {
+    if (!e.target.closest(".search-bar")) results.classList.remove("open");
+  });
+}
+
+function closeSearch() {
+  document.getElementById("searchResults").classList.remove("open");
+  document.getElementById("searchBar").classList.remove("open");
+  document.getElementById("searchInput").value = "";
+}
+
+/* ============ FORM ============ */
+function initForm() {
+  document.getElementById("inquiryForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const name = document.getElementById("fname").value;
+    const mobile = document.getElementById("fmobile").value;
+    const product = document.getElementById("fproduct").value;
+    const message = document.getElementById("fmessage").value;
+    // Send via WhatsApp
+    const msg = encodeURIComponent(`Hello Vetkey Animal Health!\n\nName: ${name}\nMobile: ${mobile}\nProduct: ${product}\n${message ? "Message: " + message : ""}\n\nPlease contact me with details.`);
+    window.open(`https://wa.me/917300007808?text=${msg}`, "_blank");
+    // Show success
+    document.getElementById("formSuccess").classList.add("show");
+    e.target.reset();
+    setTimeout(() => document.getElementById("formSuccess").classList.remove("show"), 5000);
+  });
+}
+
+/* ============ SCROLL ANIMATIONS ============ */
+function initScrollAnimations() {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("visible"); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll(".fade-up").forEach(el => observer.observe(el));
+}
+
+/* ============ NAVBAR SCROLL ============ */
+function initNavbarScroll() {
+  window.addEventListener("scroll", () => {
+    const nav = document.getElementById("navbar");
+    nav.style.boxShadow = window.scrollY > 10 ? "0 4px 20px rgba(0,0,0,.1)" : "0 2px 12px rgba(0,0,0,.06)";
+  });
+}
+
+/* ============ BOTTOM NAV ============ */
+function initBottomNav() {
+  const items = document.querySelectorAll(".bn-item");
+  items.forEach(item => {
+    item.addEventListener("click", () => {
+      items.forEach(i => i.classList.remove("active"));
+      item.classList.add("active");
+    });
+  });
+}
+
+/* ============ ALL EVENT LISTENERS ============ */
+function initEventListeners() {
+  // Hamburger
+  document.getElementById("hamburger").addEventListener("click", () => {
+    document.getElementById("navLinks").classList.toggle("open");
+  });
+  // Close nav on link click
+  document.querySelectorAll(".nav-link").forEach(l => {
+    l.addEventListener("click", () => {
+      document.getElementById("navLinks").classList.remove("open");
+      document.querySelectorAll(".nav-link").forEach(x => x.classList.remove("active"));
+      l.classList.add("active");
+    });
+  });
+  // Search toggle
+  document.getElementById("searchToggle").addEventListener("click", () => {
+    document.getElementById("searchBar").classList.toggle("open");
+    if (document.getElementById("searchBar").classList.contains("open")) {
+      setTimeout(() => document.getElementById("searchInput").focus(), 100);
+    }
+  });
+  // Cart
+  document.getElementById("cartBtn").addEventListener("click", () => {
+    renderCartBody();
+    document.getElementById("cartDrawer").classList.add("open");
+    document.getElementById("cartOverlay").classList.add("open");
+    document.body.style.overflow = "hidden";
+  });
+  document.getElementById("cartClose").addEventListener("click", closeCart);
+  document.getElementById("cartOverlay").addEventListener("click", closeCart);
+  // Modal
+  document.getElementById("modalClose").addEventListener("click", closeModal);
+  document.getElementById("modalOverlay").addEventListener("click", e => {
+    if (e.target === document.getElementById("modalOverlay")) closeModal();
+  });
+  // Testimonial arrows
+  document.getElementById("tPrev").addEventListener("click", () => goTestimonial(activeTestimonial - 1));
+  document.getElementById("tNext").addEventListener("click", () => goTestimonial(activeTestimonial + 1));
+  // Auto testimonial
+  setInterval(() => goTestimonial(activeTestimonial + 1), 5000);
+  // Init subsystems
+  initSearch();
+  initForm();
+  initFilterTabs();
+  initCategories();
+  initNavbarScroll();
+  updateCartUI();
+  // Add fade-up to sections
+  document.querySelectorAll(".categories-section, .why-section, .testimonials-section, .inquiry-section").forEach(s => {
+    s.classList.add("fade-up");
+  });
+  initScrollAnimations();
+}
+
+function closeCart() {
+  document.getElementById("cartDrawer").classList.remove("open");
+  document.getElementById("cartOverlay").classList.remove("open");
+  document.body.style.overflow = "";
+}
+
+// Keyboard ESC close
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") { closeModal(); closeCart(); closeSearch(); }
+});
+</script></body></html>
